@@ -1,0 +1,13 @@
+r/r 3:	EVIDENCIA   (Volume Label Entry)
+r/r 6:	notas_reuniao.txt
+r/r * 9:	relatorio_confidencial.pdf
+r/r * 12:	lista_clientes.docx
+r/r * 15:	credenciais_sistema.txt
+r/r * 18:	captura_tela.png
+r/r * 21:	foto_documento.jpg
+r/r * 23:	ziNKWv89
+r/r * 26:	backup_dados.zip
+v/v 16710611:	$MBR
+v/v 16710612:	$FAT1
+v/v 16710613:	$FAT2
+V/V 16710614:	$OrphanFiles

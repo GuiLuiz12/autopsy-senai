@@ -1,0 +1,5 @@
+=== CREDENCIAIS SISTEMA INTERNO ===
+Servidor: srv-dados.techcorp.local
+Usuario: joao.silva
+Senha: Alpha2025!Secure
+Token API: sk_live_8f3d9a1b6d4c2e7f

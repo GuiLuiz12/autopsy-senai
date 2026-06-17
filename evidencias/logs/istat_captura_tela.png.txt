@@ -1,0 +1,13 @@
+Directory Entry: 18
+Not Allocated
+File Attributes: File, Archive
+Size: 1206
+Name: _APTUR~1.PNG
+
+Directory Entry Times:
+Written:	2025-06-16 12:32:00 (EDT)
+Accessed:	2026-06-17 00:00:00 (EDT)
+Created:	2026-06-17 00:13:51 (EDT)
+
+Sectors:
+2120 2121 2122 0 0 0 0 0 

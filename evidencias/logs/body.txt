@@ -1,0 +1,13 @@
+0|/EVIDENCIA   (Volume Label Entry)|3|r/rrwxrwxrwx|0|0|0|1781582400|1781655230|0|1781655230
+0|/notas_reuniao.txt|6|r/rrwxrwxrwx|0|0|110|1781668800|1750090200|0|1781669630
+0|/relatorio_confidencial.pdf (deleted)|9|r/rrwxrwxrwx|0|0|0|1781668800|1781669630|0|1781669630
+0|/lista_clientes.docx (deleted)|12|r/rrwxrwxrwx|0|0|149|1781668800|1750090800|0|1781669630
+0|/credenciais_sistema.txt (deleted)|15|r/rrwxrwxrwx|0|0|151|1781668800|1750091100|0|1781669631
+0|/captura_tela.png (deleted)|18|r/rrwxrwxrwx|0|0|1206|1781668800|1750091520|0|1781669631
+0|/foto_documento.jpg (deleted)|21|r/rrwxrwxrwx|0|0|1206|1781668800|1750091400|0|1781669631
+0|/ziNKWv89 (deleted)|23|r/rrwxrwxrwx|0|0|0|1781668800|1781669630|0|1781669631
+0|/backup_dados.zip (deleted)|26|r/rrwxrwxrwx|0|0|944|1781668800|1750091700|0|1781669631
+0|/$MBR|16710611|v/v---------|0|0|512|0|0|0|0
+0|/$FAT1|16710612|v/v---------|0|0|524288|0|0|0|0
+0|/$FAT2|16710613|v/v---------|0|0|524288|0|0|0|0
+0|/$OrphanFiles|16710614|V/V---------|0|0|0|0|0|0|0

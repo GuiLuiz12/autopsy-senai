@@ -1,0 +1,7 @@
+r/r * 9:	relatorio_confidencial.pdf
+r/r * 12:	lista_clientes.docx
+r/r * 15:	credenciais_sistema.txt
+r/r * 18:	captura_tela.png
+r/r * 21:	foto_documento.jpg
+r/r * 23:	ziNKWv89
+r/r * 26:	backup_dados.zip

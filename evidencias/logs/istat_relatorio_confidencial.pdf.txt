@@ -1,0 +1,13 @@
+Directory Entry: 9
+Not Allocated
+File Attributes: File, Archive
+Size: 0
+Name: _ELATO~1.PDF
+
+Directory Entry Times:
+Written:	2026-06-17 00:13:50 (EDT)
+Accessed:	2026-06-17 00:00:00 (EDT)
+Created:	2026-06-17 00:13:50 (EDT)
+
+Sectors:
+2064 

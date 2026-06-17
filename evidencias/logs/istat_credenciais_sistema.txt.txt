@@ -1,0 +1,13 @@
+Directory Entry: 15
+Not Allocated
+File Attributes: File, Archive
+Size: 151
+Name: _REDEN~1.TXT
+
+Directory Entry Times:
+Written:	2025-06-16 12:25:00 (EDT)
+Accessed:	2026-06-17 00:00:00 (EDT)
+Created:	2026-06-17 00:13:51 (EDT)
+
+Sectors:
+2112 0 0 0 0 0 0 0 

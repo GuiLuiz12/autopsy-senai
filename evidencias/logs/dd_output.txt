@@ -1,0 +1,5 @@
+377487360 bytes (377 MB, 360 MiB) copied, 1 s, 373 MB/s536870912 bytes (537 MB, 512 MiB) copied, 1.84776 s, 291 MB/s
+
+128+0 records in
+128+0 records out
+536870912 bytes (537 MB, 512 MiB) copied, 2.06106 s, 260 MB/s

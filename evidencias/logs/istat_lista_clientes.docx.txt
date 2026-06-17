@@ -1,0 +1,13 @@
+Directory Entry: 12
+Not Allocated
+File Attributes: File, Archive
+Size: 149
+Name: _ISTA_~1.DOC
+
+Directory Entry Times:
+Written:	2025-06-16 12:20:00 (EDT)
+Accessed:	2026-06-17 00:00:00 (EDT)
+Created:	2026-06-17 00:13:50 (EDT)
+
+Sectors:
+2104 0 0 0 0 0 0 0 

@@ -1,0 +1,15 @@
+[sudo] password for kali: Disk /dev/sda: 80.09 GiB, 86000000000 bytes, 167968750 sectors
+Disk model: VBOX HARDDISK   
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xd094a0b4
+
+Device     Boot Start       End   Sectors  Size Id Type
+/dev/sda1  *     2048 167968749 167966702 80.1G 83 Linux
+---
+NAME    SIZE TYPE MOUNTPOINT MODEL
+sda    80.1G disk            VBOX HARDDISK
+└─sda1 80.1G part /          
+sr0    1024M rom             VBOX CD-ROM

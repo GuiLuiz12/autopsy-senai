@@ -1,0 +1,6 @@
+RECUPERADO (carving/backup): relatorio_confidencial.pdf (inode 9, metadados preservados)
+RECUPERADO: backup_dados.zip (inode 26, 944 bytes)
+RECUPERADO: foto_documento.jpg (inode 21, 1206 bytes)
+RECUPERADO: captura_tela.png (inode 18, 1206 bytes)
+RECUPERADO: lista_clientes.docx (inode 12, 149 bytes)
+RECUPERADO: credenciais_sistema.txt (inode 15, 151 bytes)

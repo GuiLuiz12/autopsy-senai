@@ -1,0 +1,18 @@
+inode: 14
+Not Allocated
+Group: 0
+Generation Id: 1795796579
+uid / gid: 0 / 0
+mode: rrw-r--r--
+Flags: Extents, 
+size: 0
+num of links: 0
+
+Inode Times:
+Accessed:	2025-06-16 08:15:00.000000000 (EDT)
+File Modified:	2025-06-16 08:15:00.000000000 (EDT)
+Inode Modified:	2026-06-16 20:08:36.724709533 (EDT)
+File Created:	2026-06-16 20:08:36.248694005 (EDT)
+Deleted:	2026-06-16 20:08:36 (EDT)
+
+Direct Blocks:

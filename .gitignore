@@ -1,0 +1,14 @@
+# Imagens forenses (muito grandes para GitHub)
+*.img
+evidencias/disco_teste/
+
+# Banco/caso Autopsy (gerado localmente)
+evidencias/caso_autopsy/
+*.db
+*.lck
+*.log
+*.log.*
+
+# Lixo de ferramentas
+photorec.log
+recuperados.1/
